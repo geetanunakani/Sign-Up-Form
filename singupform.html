@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="signupform.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Sign Up</h1>
+
+    <form>
+      <div class="field">
+        <label>Name</label>
+        <input type="text" required>
+        <small>Enter your name</small>
+      </div>
+
+      <div class="field">
+        <label>College</label>
+        <input type="text" required>
+        <small>Enter your college</small>
+      </div>
+
+      <div class="field email-field">
+        <label>Email</label>
+        <input type="email" required>
+        <img class="valid" src="https://cdn-icons-png.flaticon.com/512/845/845646.png">
+        <img class="invalid" src="https://cdn-icons-png.flaticon.com/512/1828/1828665.png">
+        <small>Enter a valid email</small>
+      </div>
+
+      <div class="field">
+        <label>Password</label>
+        <input type="password" required
+          pattern="(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}">
+        <small>8 chars, uppercase, number & symbol</small>
+      </div>
+
+      <div class="field">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="g" required> Male</label>
+          <label><input type="radio" name="g"> Female</label>
+          <label><input type="radio" name="g"> Other</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Age</label>
+        <input type="number" min="18" max="60" required>
+        <small>18–60 only</small>
+      </div>
+
+      <button type="submit">Create Account</button>
+    </form>
+  </div>
+</body>
+</html>
